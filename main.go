@@ -8,6 +8,9 @@ import (
 )
 
 func main() {
+	if err := LoadTasks(); err != nil {
+	fmt.Println("Error loading tasks:", err)
+}
 	// Initialize the scanner once outside the loop
 	scanner := bufio.NewScanner(os.Stdin)
 
@@ -22,7 +25,7 @@ func main() {
 
 		if input == "1" {
 			var t Task
-			t.id = time.Now().UnixMilli()
+			t.ID = time.Now().UnixMilli()
 			fmt.Println("Enter Task details: ")
 
 			fmt.Println("Enter task name:")
