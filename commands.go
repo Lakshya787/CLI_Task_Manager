@@ -4,18 +4,18 @@ import (
 	"fmt"
 )
 
-func (t Task) Add() {
+func  Add_Task(t Task) {
 	Tasks = append(Tasks, t)
 }
 
-func Display() {
+func Display_Tasks() {
 	fmt.Println(Tasks)
 }
 
-func (t Task)Delete() bool{
+func Delete_Task(TaskName string) bool{
 	h:=-1
 	for i:=0;i<len(Tasks);i++{
-		if (Tasks[i].id==t.id){
+		if (Tasks[i].Name==TaskName){
 			h=i
 		}
 	}
@@ -29,10 +29,10 @@ func (t Task)Delete() bool{
 	}
 }
 
-func (t Task) Completed() bool{
+func  Completed_Tasks(TaskName string) bool{
 	h:=-1
 	for i:=0;i<len(Tasks);i++{
-		if (Tasks[i].id==t.id){
+		if (Tasks[i].Name==TaskName){
 			h=i
 		}
 	}
